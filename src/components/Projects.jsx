@@ -29,7 +29,7 @@ const projects = [
     description: 'A travel booking web app for searching destinations, booking trips, and managing reservations.',
     tech: ['Django','MySql','FAST API'],
     github: 'https://github.com/Rajat-Dub3y/TravelBooker',
-    live: 'https://example.com',
+    live: 'https://raja1dub3y.pythonanywhere.com/',
     featured: false,
   },
 ];
