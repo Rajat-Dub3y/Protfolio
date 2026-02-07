@@ -17,11 +17,11 @@ const ContactSection = () => {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-6 mb-10">
             <div className="flex items-center gap-2 text-muted-foreground">
               <Mail size={18} className="text-primary" />
-              <span className="font-mono text-sm">alex@example.com</span>
+              <span className="font-mono text-sm">rajat.3dub3y@gmail.com</span>
             </div>
             <div className="flex items-center gap-2 text-muted-foreground">
               <MapPin size={18} className="text-primary" />
-              <span className="font-mono text-sm">San Francisco, CA</span>
+              <span className="font-mono text-sm">Haldia,WestBangal</span>
             </div>
           </div>
           
